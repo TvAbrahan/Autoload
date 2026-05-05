@@ -16,26 +16,21 @@ El objetivo es organizar el código usando *namespaces* y permitir la carga auto
 
 ### ▶️ Pasos
 
-1. Clonar el repositorio:
 
-```bash
-git clone <URL_DEL_REPOSITORIO>
-cd AutoCarga
-```
 
-2. Instalar dependencias:
+1. Instalar dependencias:
 
 ```bash
 composer install
 ```
 
-3. Generar el autoload:
+2. Generar el autoload:
 
 ```bash
 composer dump-autoload
 ```
 
-4. Ejecutar el archivo de prueba:
+3. Ejecutar el archivo de prueba:
 
 ```bash
 php prueba.php
