@@ -1,6 +1,6 @@
-#  Proyecto: Autocarga con PSR-4 en PHP
+# 🚀 Proyecto: Autocarga con PSR-4 en PHP
 
-##  Descripción
+## 📌 Descripción
 
 Este proyecto implementa un sistema de autocarga de clases en PHP utilizando el estándar **PSR-4** mediante Composer.
 El objetivo es organizar el código usando *namespaces* y permitir la carga automática de clases sin utilizar `require` o `include` manualmente.
@@ -15,8 +15,6 @@ El objetivo es organizar el código usando *namespaces* y permitir la carga auto
 * Composer instalado
 
 ### ▶️ Pasos
-
-
 
 1. Instalar dependencias:
 
@@ -40,6 +38,7 @@ php prueba.php
 
 ## 📁 Estructura de archivos
 
+```
 AutoCarga/
 │
 ├── App/
@@ -55,6 +54,7 @@ AutoCarga/
 ├── prueba.php
 ├── README.md
 └── .gitignore
+```
 
 ---
 
@@ -66,9 +66,11 @@ AutoCarga/
 | Database\       | Database/       |
 | Database\Model\ | Database/Model/ |
 
-### 📌 Ejemplo real del proyecto
+---
 
-Archivo: `Database/Model/ProductModel.php`
+## 📌 Ejemplo real del proyecto
+
+### Archivo: `Database/Model/ProductModel.php`
 
 ```php
 <?php
@@ -82,29 +84,23 @@ class ProductModel{
         return 123;
     }
 }
-
-Archivo: App/User.php 
 ```
 
+### Archivo: `App/User.php`
+
+```php
 <?php
 
-namespace *App*;
+namespace App;
 
-Class User{
+class User{
 
-    public function getName():string
-
-    {
-
-        return "Dave";
-
-    }
-
+    public function getName(): string
+    {
+        return "Dave";
+    }
 }
-
-?>
-
-   
+```
 
 ---
 
@@ -115,12 +111,12 @@ Archivo: `prueba.php`
 ```php
 <?php
 
+require "vendor/autoload.php";
+
 use App\User;
 use Database\Model\ProductModel;
 
-require "vendor/autoload.php";
-
-$user = new User;
+$user = new User();
 echo $user->getName();
 echo "\n";
 
@@ -135,7 +131,7 @@ echo $product->getId();
 ### ✅ Resultado esperado:
 
 ```
-dave
+Dave
 123
 ```
 
@@ -182,5 +178,6 @@ Esto evita subir dependencias innecesarias al repositorio, ya que se generan loc
 ---
 
 ## 📌 Autor
+
 Abrahan Tuñon
 Proyecto académico – Implementación de Autoload PSR-4 en PHP.
